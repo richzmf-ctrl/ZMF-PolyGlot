@@ -150,9 +150,11 @@ struct TutorChatView: View {
         }
         if let llm {
             generate(with: llm)
-        } else if var s = scripted, let next = s.next() {
+        } else if var s = scripted {
+            if let next = s.next() {
+                lines.append(ChatLine(role: "assistant", text: next.text, gloss: next.english, scripted: true))
+            }
             scripted = s
-            lines.append(ChatLine(role: "assistant", text: next.text, gloss: next.english, scripted: true))
         }
     }
 
