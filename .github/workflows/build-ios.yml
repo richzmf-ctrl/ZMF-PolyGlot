@@ -43,7 +43,10 @@ jobs:
           swift --version
 
       - name: Install XcodeGen
-        run: brew install xcodegen
+        run: |
+          brew install xcodegen
+          # Report every compile error in one run instead of stopping at the first failing file.
+          defaults write com.apple.dt.Xcode IDEBuildingContinueBuildingAfterErrors -bool YES
 
       - name: Validate language content
         run: |
@@ -91,7 +94,7 @@ jobs:
             -clonedSourcePackagesDirPath build/SourcePackages \
             -only-testing:ZMFPolyglotTests \
             -resultBundlePath build/reports/UnitTests.xcresult \
-            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build/reports/unit-tests.log | grep -E "Test Case|error:|warning: unable|\*\* TEST|Executed" | tail -200
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build/reports/unit-tests.log | grep -E "Test Case|error:|warning: unable|\*\* TEST|Executed" | sed "s|$GITHUB_WORKSPACE/||" | sort -u | tail -300
 
       - name: UI tests (iOS Simulator)
         if: github.event_name != 'workflow_dispatch' || inputs.run_ui_tests

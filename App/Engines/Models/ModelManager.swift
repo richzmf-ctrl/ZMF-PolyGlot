@@ -115,7 +115,8 @@ final class ModelManager: NSObject, ObservableObject {
         return (m, url)
     }
 
-    func installedASRPath(preferred: String? = AppSettings.shared.selectedASRId) -> String? {
+    func installedASRPath(preferred: String? = nil) -> String? {
+        let preferred = preferred ?? AppSettings.shared.selectedASRId
         let list = installed(.asr)
         let pick = list.first { $0.id == preferred } ?? list.first { $0.recommended } ?? list.first
         return pick.flatMap(fileURL(for:))?.path
