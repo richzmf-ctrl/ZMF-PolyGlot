@@ -10,7 +10,7 @@ final class AudioAnalysisTests: XCTestCase {
     func testPitchOfSyntheticTone() {
         let x = Self.tone(200, seconds: 1)
         let f0 = AudioAnalysis.pitchContour(x, sampleRate: 16_000).filter { $0 > 0 }
-        XCTAssertFalse(f0.isEmpty)
+        guard !f0.isEmpty else { return XCTFail("no voiced frames detected") }
         let median = f0.sorted()[f0.count / 2]
         XCTAssertEqual(median, 200, accuracy: 6)
     }
@@ -34,6 +34,12 @@ final class AudioAnalysisTests: XCTestCase {
         XCTAssertEqual(q.clippingGrade, .good)
         let clipped = Self.tone(200, seconds: 1, amp: 2).map { max(-1, min(1, $0)) }
         XCTAssertEqual(AudioAnalysis.quality(clipped, sampleRate: 16_000).clippingGrade, .poor)
+    }
+
+    func testContinuousSilenceHasNoSpeech() {
+        let x = [Float](repeating: 0, count: 16_000)
+        XCTAssertTrue(AudioAnalysis.speechSegments(x, sampleRate: 16_000).isEmpty)
+        XCTAssertTrue(AudioAnalysis.pitchContour(x, sampleRate: 16_000).allSatisfy { $0 == 0 })
     }
 
     func testIntonationCorrelation() {

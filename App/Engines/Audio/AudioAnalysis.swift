@@ -84,7 +84,10 @@ enum AudioAnalysis {
     }
 
     static func voiceThreshold(noise: Float, speech: Float) -> Float {
-        max(noise + 6, noise + (speech - noise) * 0.35)
+        // Little dynamic range means the clip is either continuous sound (no pauses) or
+        // continuous silence: gate on an absolute floor instead of the relative split.
+        if speech - noise < 10 { return max(-50, speech - 10) }
+        return max(noise + 6, noise + (speech - noise) * 0.35)
     }
 
     /// Speech segments as (start, end) seconds, merging gaps shorter than `minGap`.
