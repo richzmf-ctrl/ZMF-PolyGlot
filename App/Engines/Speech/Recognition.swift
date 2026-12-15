@@ -51,12 +51,13 @@ enum AppleRecognizer {
         req.shouldReportPartialResults = false
         req.contextualStrings = contextualStrings
         return try await withCheckedThrowingContinuation { cont in
-            var done = false
+            let once = Once()
             r.recognitionTask(with: req) { result, error in
-                if done { return }
-                if let error { done = true; cont.resume(throwing: RecognitionError.failed(error.localizedDescription)); return }
-                guard let result, result.isFinal else { return }
-                done = true
+                if let error {
+                    if once.claim() { cont.resume(throwing: RecognitionError.failed(error.localizedDescription)) }
+                    return
+                }
+                guard let result, result.isFinal, once.claim() else { return }
                 let best = result.bestTranscription
                 let words = best.segments.map { RecognizedWord(text: $0.substring, confidence: $0.confidence) }
                 cont.resume(returning: Transcript(text: best.formattedString, words: words, engine: "Apple Speech (on-device)", onDevice: true))

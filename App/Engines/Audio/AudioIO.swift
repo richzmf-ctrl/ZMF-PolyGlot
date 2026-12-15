@@ -61,6 +61,7 @@ enum AudioIO {
               let buf = AVAudioPCMBuffer(pcmFormat: fmt, frameCapacity: AVAudioFrameCount(max(samples.count, 1))) else {
             throw AudioIOError.conversionFailed
         }
+        guard !samples.isEmpty else { throw AudioIOError.empty }
         buf.frameLength = AVAudioFrameCount(samples.count)
         samples.withUnsafeBufferPointer { src in
             buf.floatChannelData![0].update(from: src.baseAddress!, count: samples.count)
