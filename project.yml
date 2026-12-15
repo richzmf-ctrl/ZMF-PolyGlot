@@ -1,0 +1,131 @@
+name: ZMFPolyglot
+options:
+  bundleIdPrefix: com.zmftechnologies
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+  groupSortPosition: top
+settings:
+  base:
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "18.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: "NO"
+    DEAD_CODE_STRIPPING: "YES"
+packages:
+  ChatterboxCoreML:
+    url: https://github.com/iliasaz/chatterbox-coreml
+    revision: b8288834e783f3a6210757fbaf62f9014220bff9
+targets:
+  ZMFLlamaKit:
+    type: framework
+    platform: iOS
+    sources:
+      - path: Kits/LlamaKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zmftechnologies.polyglot.llamakit
+        GENERATE_INFOPLIST_FILE: "YES"
+        SKIP_INSTALL: "YES"
+        "FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]": "$(inherited) $(SRCROOT)/Vendor/llama.xcframework/ios-arm64"
+        "OTHER_LDFLAGS[sdk=iphoneos*]": "$(inherited) -framework llama"
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @loader_path/Frameworks"
+  ZMFWhisperKit:
+    type: framework
+    platform: iOS
+    sources:
+      - path: Kits/WhisperKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zmftechnologies.polyglot.whisperkit
+        GENERATE_INFOPLIST_FILE: "YES"
+        SKIP_INSTALL: "YES"
+        "FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]": "$(inherited) $(SRCROOT)/Vendor/whisper.xcframework/ios-arm64"
+        "OTHER_LDFLAGS[sdk=iphoneos*]": "$(inherited) -framework whisper"
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @loader_path/Frameworks"
+  ZMFPolyglot:
+    type: application
+    platform: iOS
+    sources:
+      - path: App
+      - path: Content
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - target: ZMFLlamaKit
+      - target: ZMFWhisperKit
+      - package: ChatterboxCoreML
+    postCompileScripts:
+      - name: Embed native inference frameworks (device only)
+        script: "\"${SRCROOT}/scripts/embed-native-frameworks.sh\""
+        basedOnDependencyAnalysis: false
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: ZMF Polyglot
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        LSRequiresIPhoneOS: true
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIApplicationSupportsIndirectInputEvents: true
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
+        NSMicrophoneUsageDescription: "ZMF Polyglot records your voice for pronunciation practice and, only if you choose, to build a personal voice profile that stays on this iPhone."
+        NSSpeechRecognitionUsageDescription: "ZMF Polyglot transcribes your practice recordings on this device to give pronunciation feedback."
+        NSFaceIDUsageDescription: "Face ID protects your private phrasebooks and heritage profile."
+        NSCameraUsageDescription: "ZMF Polyglot reads text from photos you take (signs, menus, ancestry screenshots) on this device."
+        NSPhotoLibraryUsageDescription: "ZMF Polyglot reads text from images you choose, on this device."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zmftechnologies.polyglot
+        PRODUCT_NAME: ZMFPolyglot
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
+  ZMFPolyglotTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests/UnitTests
+    dependencies:
+      - target: ZMFPolyglot
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zmftechnologies.polyglot.tests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/ZMFPolyglot.app/ZMFPolyglot"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  ZMFPolyglotUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: Tests/UITests
+    dependencies:
+      - target: ZMFPolyglot
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zmftechnologies.polyglot.uitests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_TARGET_NAME: ZMFPolyglot
+schemes:
+  ZMFPolyglot:
+    build:
+      targets:
+        ZMFPolyglot: all
+        ZMFPolyglotTests: [test]
+        ZMFPolyglotUITests: [test]
+    test:
+      config: Debug
+      gatherCoverageData: true
+      targets:
+        - ZMFPolyglotTests
+        - ZMFPolyglotUITests
+    archive:
+      config: Release

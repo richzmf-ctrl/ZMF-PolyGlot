@@ -1,0 +1,301 @@
+id	term	note
+hello	halò	also: latha math (good day)
+goodbye	mar sin leat	plural/formal: mar sin leibh; also: tìoraidh (informal)
+good_morning	madainn mhath	
+good_evening	feasgar math	
+good_night	oidhche mhath	
+please	mas e do thoil e	formal/plural: mas e ur toil e
+thank_you	tapadh leat	formal/plural: tapadh leibh
+yes	seadh	usually answer with the verb: Tha (is) / Chan eil (is not)
+no	chan e	
+sorry	tha mi duilich	
+excuse_me	gabh mo leisgeul	
+welcome	fàilte	ceud mìle fàilte = a hundred thousand welcomes
+how_are_you	ciamar a tha thu?	formal/plural: ciamar a tha sibh?
+fine	tha gu math	
+my_name_is	is mise …	also: … an t-ainm a th' orm
+i	mi	
+you	thu	formal/plural: sibh
+he	e	
+she	i	
+we	sinn	
+they	iad	
+man	fear (m)	
+woman	boireannach (m)	grammatically masculine
+child	pàiste (m)	also: leanabh
+boy	balach (m)	
+girl	nighean (f)	
+friend	caraid (m)	
+person	duine (m)	pl. daoine
+name	ainm (m)	
+neighbour	nàbaidh (m)	
+family	teaghlach (m)	
+mother	màthair (f)	
+father	athair (m)	
+brother	bràthair (m)	
+sister	piuthar (f)	
+son	mac (m)	
+daughter	nighean (f)	same word as girl
+grandmother	seanmhair (f)	
+grandfather	seanair (m)	
+uncle	bràthair-athar (m)	father's side; mother's side: bràthair-màthar
+aunt	piuthar-athar (f)	mother's side: piuthar-màthar
+cousin	co-ogha (m)	
+husband	an duine (m)	also: fear-pòsta
+wife	bean (f)	also: bean-phòsta
+parents	pàrantan	
+one	aon	counting: a h-aon
+two	dà	counting: a dhà
+three	trì	
+four	ceithir	
+five	còig	
+six	sia	
+seven	seachd	
+eight	ochd	
+nine	naoi	
+ten	deich	
+eleven	aon deug	
+twelve	dà dheug	
+twenty	fichead	
+hundred	ceud	
+thousand	mìle	
+bread	aran (m)	
+water	uisge (m)	
+coffee	cofaidh (m)	
+tea	tì (f)	
+milk	bainne (m)	
+cheese	càise (m)	
+meat	feòil (f)	
+fish	iasg (m)	
+apple	ubhal (m)	
+beer	leann (m)	
+wine	fìon (m)	
+soup	brot (m)	
+egg	ugh (m)	
+butter	ìm (m)	
+potato	buntàta (m)	
+house	taigh (m)	
+room	seòmar (m)	
+kitchen	cidsin (m)	
+door	doras (m)	
+window	uinneag (f)	
+table	bòrd (m)	
+chair	sèithear (m)	
+bed	leabaidh (f)	
+key	iuchair (f)	
+garden	gàrradh (m)	
+bathroom	seòmar-ionnlaid (m)	
+roof	mullach (m)	
+wall	balla (m)	
+lamp	lampa (m)	
+book	leabhar (m)	
+head	ceann (m)	
+eye	sùil (f)	
+ear	cluas (f)	
+nose	sròn (f)	
+mouth	beul (m)	
+hand	làmh (f)	
+foot	cas (f)	same word for leg
+heart	cridhe (m)	
+tooth	fiacail (f)	
+arm	gàirdean (m)	
+leg	cas (f)	
+doctor	dotair (m)	
+ill	tinn	
+pain	pian (m)	
+medicine	cungaidh-leigheis (f)	
+red	dearg	
+blue	gorm	
+green	uaine	grey-green of grass/hills: glas
+yellow	buidhe	
+white	geal	
+black	dubh	
+big	mòr	
+small	beag	
+good	math	
+bad	dona	
+new	ùr	
+old	sean	before the noun: seann taigh
+beautiful	brèagha	
+hot	teth	
+cold	fuar	
+to_be	bi	tha (is), chan eil (is not); copula: is
+to_have	tha … agam	literally "is … at me"
+to_go	falbh	movement towards: dol (a' dol)
+to_come	thig	
+to_eat	ith	
+to_drink	òl	
+to_speak	bruidhinn	
+to_see	faic	
+to_hear	cluinn	
+to_know	tha fios agam	
+to_want	iarr	tha mi ag iarraidh = I want
+to_live	fuirich	tha mi a' fuireach = I live
+to_sleep	caidil	
+to_do	dèan	
+to_say	abair	
+to_read	leugh	
+to_write	sgrìobh	
+to_learn	ionnsaich	
+to_understand	tuig	
+to_work	obraich	
+to_buy	ceannaich	
+to_give	thoir	
+to_take	gabh	
+to_love	gràdhaich	usually: tha gaol agam air …
+to_sing	seinn	
+to_play	cluich	
+to_open	fosgail	
+to_close	dùin	
+to_help	cuidich	
+to_wait	fuirich	also "to stay/live"
+town	baile (m)	
+street	sràid (f)	
+church	eaglais (f)	
+school	sgoil (f)	
+shop	bùth (m/f)	
+market	margadh (m)	
+bank	banca (m)	
+hospital	ospadal (m)	
+left	air an làimh chlì	
+right	air an làimh dheis	
+straight_ahead	dìreach air adhart	
+here	an seo	
+there	an sin	
+near	faisg	
+far	fada air falbh	
+train	trèana (f)	
+bus	bus (m)	
+car	càr (m)	
+ticket	tiogaid (f)	
+station	stèisean (m)	
+airport	port-adhair (m)	
+plane	itealan (m)	
+boat	bàta (m)	
+bicycle	baidhsagal (m)	
+road	rathad (m)	
+map	mapa (m)	
+passport	cead-siubhail (m)	
+hotel	taigh-òsta (m)	
+luggage	bagaichean (pl)	
+journey	turas (m)	
+sun	grian (f)	
+rain	uisge (m)	same word as water
+snow	sneachd (m)	
+wind	gaoth (f)	
+sky	adhar (m)	also: speur
+cloud	sgòth (f)	
+sea	muir (f)	also: fairge
+river	abhainn (f)	
+mountain	beinn (f)	anglicised in place names as "Ben"
+tree	craobh (f)	
+flower	flùr (m)	also: dìthean
+forest	coille (f)	
+lake	loch (m)	
+island	eilean (m)	
+weather	aimsir (f)	also: sìde
+shirt	lèine (f)	
+shoe	bròg (f)	
+coat	còta (m)	
+hat	ad (f)	
+dress	dreasa (f)	
+trousers	briogais (f)	
+money	airgead (m)	
+price	prìs (f)	
+cheap	saor	
+expensive	daor	
+how_much	dè na th' air?	also: cia mheud a th' air?
+receipt	cuidhteas (m)	
+size	meud (m)	
+gift	tiodhlac (m)	also: preusant
+bag	baga (m)	also: poca
+work	obair (f)	
+office	oifis (f)	
+teacher	tidsear (m)	also: neach-teagaisg
+student	oileanach (m)	
+university	oilthigh (m)	
+lesson	leasan (m)	
+question	ceist (f)	
+answer	freagairt (f)	
+word	facal (m)	
+language	cànan (m)	
+computer	coimpiutair (m)	
+phone	fòn (m)	
+pen	peann (m)	
+paper	pàipear (m)	
+exam	deuchainn (f)	
+happy	toilichte	
+sad	brònach	
+tired	sgìth	
+i_am_hungry	tha an t-acras orm	
+i_am_thirsty	tha am pathadh orm	
+angry	feargach	tha an fhearg orm = I am angry
+fear	eagal (m)	tha eagal orm = I am afraid
+love	gaol (m)	also: gràdh
+i_love_you	tha gaol agam ort	
+i_miss_you	tha mi gad ionndrainn	
+proud	pròiseil	
+calm	sàmhach	also: socair
+kiss	pòg (f)	
+smile	gàire (f)	also: fiamh-ghàire
+dream	bruadar (m)	
+day	latha (m)	
+week	seachdain (f)	
+month	mìos (m/f)	
+year	bliadhna (f)	
+today	an-diugh	
+tomorrow	a-màireach	
+yesterday	an-dè	
+now	a-nis	
+morning	madainn (f)	
+evening	feasgar (m)	
+monday	Diluain	
+saturday	Disathairne	
+sunday	Didòmhnaich	Presbyterian usage: Là na Sàbaid
+hour	uair (f)	
+always	an-còmhnaidh	
+what	dè?	
+who	cò?	
+where	càite?	càite a bheil …? = where is …?
+when	cuin?	
+why	carson?	
+how	ciamar?	
+which	cò aca?	
+and	agus	often shortened to 's
+but	ach	
+or	no	
+because	oir	also: a chionn 's gu
+with	le	in company with: còmhla ri
+without	gun	
+very	glè	glè mhath = very good
+also	cuideachd	
+dog	cù (m)	
+cat	cat (m)	
+horse	each (m)	
+cow	bò (f)	
+bird	eun (m)	
+pig	muc (f)	
+sheep	caora (f)	
+hen	cearc (f)	
+mouse	luch (f)	
+fox	sionnach (m)	
+farm	tuathanas (m)	
+field	achadh (m)	also: raon
+village	baile beag (m)	
+bridge	drochaid (f)	
+castle	caisteal (m)	
+song	òran (m)	
+music	ceòl (m)	
+dance	dannsa (m)	
+story	sgeulachd (f)	
+festival	fèis (f)	the Mòd is the main Gaelic festival
+tradition	dualchas (m)	heritage/tradition
+history	eachdraidh (f)	
+ancestor	sinnsear (m)	
+homeland	dùthaich (f)	
+poem	dàn (m)	
+game	geama (m)	
+holiday	saor-làithean (pl)	
+christmas	an Nollaig	
+birthday	co-là-breith (m)	
+cheers	slàinte mhath!	

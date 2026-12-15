@@ -1,0 +1,4 @@
+# Pinned native inference runtimes. Verified by scripts/fetch-vendor.sh (SHA-256 of the zip).
+# name|url|sha256|xcframework dir inside zip
+llama|https://github.com/ggml-org/llama.cpp/releases/download/b13269/llama-b13269-xcframework.zip|d346516a7b5811b235ac3f807cc5fa365aba48b9cd253c8a7b45519947fdf88f|build-apple/llama.xcframework
+whisper|https://github.com/ggml-org/whisper.cpp/releases/download/v1.9.0/whisper-v1.9.0-xcframework.zip|fd6af2471980094eadf8a19d4241ab89cd64c6110bfb75793cdcc68cb2ccf467|build-apple/whisper.xcframework

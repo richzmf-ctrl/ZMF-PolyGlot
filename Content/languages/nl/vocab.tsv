@@ -1,0 +1,301 @@
+id	term	note
+hello	hallo	informal: hoi
+goodbye	tot ziens	informal: doei; Belgium: salut, dag
+good_morning	goedemorgen	
+good_evening	goedenavond	
+good_night	goedenacht	informal: welterusten (sleep well)
+please	alsjeblieft	formal: alstublieft; Belgium uses alstublieft also for "here you are"
+thank_you	dank je wel	formal: dank u wel
+yes	ja	
+no	nee	
+sorry	sorry	formal: het spijt me
+excuse_me	pardon	also: excuseer (Belgium)
+welcome	welkom	
+how_are_you	hoe gaat het?	formal: hoe gaat het met u?
+fine	goed, dank je	
+my_name_is	ik heet …	also: mijn naam is …
+i	ik	
+you	jij	unstressed: je; formal: u; Flemish: gij/ge
+he	hij	
+she	zij	unstressed: ze
+we	wij	unstressed: we
+they	zij	unstressed: ze
+man	de man	pl. mannen
+woman	de vrouw	pl. vrouwen
+child	het kind	pl. kinderen
+boy	de jongen	
+girl	het meisje	diminutives are always het
+friend	de vriend	f. de vriendin
+person	de persoon	also: de mens (human being)
+name	de naam	
+neighbour	de buurman	f. de buurvrouw
+family	de familie	nuclear family: het gezin
+mother	de moeder	informal: mama
+father	de vader	informal: papa
+brother	de broer	
+sister	de zus	also: zuster
+son	de zoon	
+daughter	de dochter	
+grandmother	de grootmoeder	informal: oma
+grandfather	de grootvader	informal: opa
+uncle	de oom	
+aunt	de tante	
+cousin	de neef	f. de nicht (also nephew/niece)
+husband	de man	also: echtgenoot
+wife	de vrouw	also: echtgenote
+parents	de ouders	
+one	een	written één when stressed
+two	twee	
+three	drie	
+four	vier	
+five	vijf	
+six	zes	
+seven	zeven	
+eight	acht	
+nine	negen	
+ten	tien	
+eleven	elf	
+twelve	twaalf	
+twenty	twintig	
+hundred	honderd	
+thousand	duizend	
+bread	het brood	
+water	het water	
+coffee	de koffie	
+tea	de thee	
+milk	de melk	
+cheese	de kaas	
+meat	het vlees	
+fish	de vis	
+apple	de appel	
+beer	het bier	Belgium: een pintje (a glass of lager)
+wine	de wijn	
+soup	de soep	
+egg	het ei	pl. eieren
+butter	de boter	
+potato	de aardappel	
+house	het huis	
+room	de kamer	
+kitchen	de keuken	
+door	de deur	
+window	het raam	also: het venster (Belgium)
+table	de tafel	
+chair	de stoel	
+bed	het bed	
+key	de sleutel	
+garden	de tuin	
+bathroom	de badkamer	
+roof	het dak	
+wall	de muur	
+lamp	de lamp	
+book	het boek	
+head	het hoofd	informal: de kop
+eye	het oog	pl. ogen
+ear	het oor	
+nose	de neus	
+mouth	de mond	
+hand	de hand	
+foot	de voet	
+heart	het hart	
+tooth	de tand	
+arm	de arm	
+leg	het been	pl. benen
+doctor	de dokter	also: de arts
+ill	ziek	
+pain	de pijn	
+medicine	het medicijn	also: het geneesmiddel
+red	rood	
+blue	blauw	
+green	groen	
+yellow	geel	
+white	wit	
+black	zwart	
+big	groot	
+small	klein	
+good	goed	
+bad	slecht	
+new	nieuw	
+old	oud	
+beautiful	mooi	
+hot	heet	of weather: warm
+cold	koud	
+to_be	zijn	ik ben, jij bent, hij is
+to_have	hebben	ik heb, jij hebt, hij heeft
+to_go	gaan	
+to_come	komen	
+to_eat	eten	
+to_drink	drinken	
+to_speak	spreken	also: praten (to talk)
+to_see	zien	
+to_hear	horen	
+to_know	weten	people/places: kennen
+to_want	willen	ik wil
+to_live	wonen	to be alive: leven
+to_sleep	slapen	
+to_do	doen	to make: maken
+to_say	zeggen	
+to_read	lezen	
+to_write	schrijven	
+to_learn	leren	
+to_understand	begrijpen	also: verstaan (hear clearly)
+to_work	werken	
+to_buy	kopen	
+to_give	geven	
+to_take	nemen	
+to_love	houden van	ik hou van jou
+to_sing	zingen	
+to_play	spelen	
+to_open	openen	also: opendoen
+to_close	sluiten	also: dichtdoen
+to_help	helpen	
+to_wait	wachten	
+town	de stad	
+street	de straat	
+church	de kerk	
+school	de school	
+shop	de winkel	
+market	de markt	
+bank	de bank	
+hospital	het ziekenhuis	
+left	links	
+right	rechts	
+straight_ahead	rechtdoor	
+here	hier	
+there	daar	
+near	dichtbij	
+far	ver	
+train	de trein	
+bus	de bus	
+car	de auto	Belgium: de wagen
+ticket	het kaartje	also: het ticket, het biljet
+station	het station	
+airport	de luchthaven	also: het vliegveld
+plane	het vliegtuig	
+boat	de boot	
+bicycle	de fiets	
+road	de weg	
+map	de kaart	also: de plattegrond (town map)
+passport	het paspoort	
+hotel	het hotel	
+luggage	de bagage	
+journey	de reis	
+sun	de zon	
+rain	de regen	
+snow	de sneeuw	
+wind	de wind	
+sky	de lucht	also: de hemel
+cloud	de wolk	
+sea	de zee	
+river	de rivier	
+mountain	de berg	
+tree	de boom	
+flower	de bloem	
+forest	het bos	
+lake	het meer	
+island	het eiland	
+weather	het weer	
+shirt	het overhemd	Belgium: het hemd
+shoe	de schoen	
+coat	de jas	
+hat	de hoed	
+dress	de jurk	Belgium: het kleed
+trousers	de broek	
+money	het geld	
+price	de prijs	
+cheap	goedkoop	
+expensive	duur	
+how_much	hoeveel kost het?	
+receipt	het bonnetje	also: het kasticket (Belgium)
+size	de maat	
+gift	het cadeau	also: het geschenk
+bag	de tas	plastic bag: het zakje
+work	het werk	
+office	het kantoor	
+teacher	de leraar	f. de lerares; Belgium: de leerkracht
+student	de student	f. de studente
+university	de universiteit	
+lesson	de les	
+question	de vraag	
+answer	het antwoord	
+word	het woord	
+language	de taal	
+computer	de computer	
+phone	de telefoon	mobile: de gsm (Belgium), de mobiel (NL)
+pen	de pen	ballpoint: de balpen
+paper	het papier	
+exam	het examen	also: de toets (test)
+happy	blij	also: gelukkig
+sad	verdrietig	also: droevig
+tired	moe	
+i_am_hungry	ik heb honger	
+i_am_thirsty	ik heb dorst	
+angry	boos	also: kwaad
+fear	de angst	also: de schrik
+love	de liefde	
+i_love_you	ik hou van jou	
+i_miss_you	ik mis je	
+proud	trots	Belgium also: fier
+calm	rustig	also: kalm
+kiss	de kus	informal: het kusje
+smile	de glimlach	
+dream	de droom	
+day	de dag	
+week	de week	
+month	de maand	
+year	het jaar	
+today	vandaag	
+tomorrow	morgen	
+yesterday	gisteren	
+now	nu	
+morning	de ochtend	also: de morgen
+evening	de avond	
+monday	maandag	
+saturday	zaterdag	
+sunday	zondag	
+hour	het uur	
+always	altijd	
+what	wat?	
+who	wie?	
+where	waar?	
+when	wanneer?	
+why	waarom?	
+how	hoe?	
+which	welk / welke?	welk + het-word, welke + de-word
+and	en	
+but	maar	
+or	of	
+because	omdat	verb goes to the end; also: want (normal order)
+with	met	
+without	zonder	
+very	heel	also: erg, zeer
+also	ook	
+dog	de hond	
+cat	de kat	
+horse	het paard	
+cow	de koe	
+bird	de vogel	
+pig	het varken	
+sheep	het schaap	
+hen	de kip	
+mouse	de muis	
+fox	de vos	
+farm	de boerderij	
+field	het veld	
+village	het dorp	
+bridge	de brug	
+castle	het kasteel	
+song	het lied	also: het liedje
+music	de muziek	
+dance	de dans	
+story	het verhaal	
+festival	het feest	music festival: het festival
+tradition	de traditie	
+history	de geschiedenis	
+ancestor	de voorouder	
+homeland	het vaderland	also: het thuisland
+poem	het gedicht	
+game	het spel	
+holiday	de vakantie	public holiday: de feestdag
+christmas	Kerstmis	
+birthday	de verjaardag	
+cheers	proost!	also: gezondheid!; Belgium: santé!

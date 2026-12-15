@@ -1,0 +1,301 @@
+id	term	note
+hello	hallo	South Germany/Austria: Grüß Gott, servus; Switzerland: grüezi
+goodbye	auf Wiedersehen	informal: tschüss; Austria/Bavaria: servus, pfiat di; Switzerland: uf Widerluege
+good_morning	guten Morgen	
+good_evening	guten Abend	
+good_night	gute Nacht	
+please	bitte	
+thank_you	danke	danke schön; Switzerland: merci
+yes	ja	contradicting a negative: doch
+no	nein	
+sorry	Entschuldigung	also: tut mir leid
+excuse_me	Entschuldigung	formal: entschuldigen Sie
+welcome	willkommen	
+how_are_you	wie geht's?	formal: wie geht es Ihnen?
+fine	gut, danke	
+my_name_is	ich heiße …	also: mein Name ist …
+i	ich	
+you	du	formal: Sie (capitalised)
+he	er	
+she	sie	
+we	wir	
+they	sie	
+man	der Mann	pl. die Männer
+woman	die Frau	
+child	das Kind	pl. die Kinder
+boy	der Junge	South: der Bub
+girl	das Mädchen	diminutive -chen is always das
+friend	der Freund	f. die Freundin
+person	die Person	also: der Mensch
+name	der Name	
+neighbour	der Nachbar	f. die Nachbarin
+family	die Familie	
+mother	die Mutter	informal: Mama
+father	der Vater	informal: Papa
+brother	der Bruder	
+sister	die Schwester	
+son	der Sohn	
+daughter	die Tochter	
+grandmother	die Großmutter	informal: Oma
+grandfather	der Großvater	informal: Opa
+uncle	der Onkel	
+aunt	die Tante	
+cousin	der Cousin	f. die Cousine
+husband	der Mann	also: der Ehemann
+wife	die Frau	also: die Ehefrau
+parents	die Eltern	
+one	eins	before nouns: ein/eine
+two	zwei	on the phone: zwo
+three	drei	
+four	vier	
+five	fünf	
+six	sechs	
+seven	sieben	
+eight	acht	
+nine	neun	
+ten	zehn	
+eleven	elf	
+twelve	zwölf	
+twenty	zwanzig	
+hundred	hundert	
+thousand	tausend	
+bread	das Brot	bread roll: das Brötchen; Bavaria/Austria: die Semmel
+water	das Wasser	
+coffee	der Kaffee	
+tea	der Tee	
+milk	die Milch	
+cheese	der Käse	
+meat	das Fleisch	
+fish	der Fisch	
+apple	der Apfel	
+beer	das Bier	
+wine	der Wein	
+soup	die Suppe	
+egg	das Ei	pl. die Eier
+butter	die Butter	
+potato	die Kartoffel	Austria: der Erdapfel
+house	das Haus	pl. die Häuser
+room	das Zimmer	also: der Raum
+kitchen	die Küche	
+door	die Tür	
+window	das Fenster	
+table	der Tisch	
+chair	der Stuhl	
+bed	das Bett	
+key	der Schlüssel	
+garden	der Garten	
+bathroom	das Badezimmer	
+roof	das Dach	
+wall	die Wand	outside wall: die Mauer
+lamp	die Lampe	
+book	das Buch	pl. die Bücher
+head	der Kopf	
+eye	das Auge	
+ear	das Ohr	
+nose	die Nase	
+mouth	der Mund	
+hand	die Hand	
+foot	der Fuß	
+heart	das Herz	
+tooth	der Zahn	
+arm	der Arm	
+leg	das Bein	
+doctor	der Arzt	f. die Ärztin; address: Herr/Frau Doktor
+ill	krank	
+pain	der Schmerz	
+medicine	das Medikament	also: die Medizin
+red	rot	
+blue	blau	
+green	grün	
+yellow	gelb	
+white	weiß	
+black	schwarz	
+big	groß	
+small	klein	
+good	gut	
+bad	schlecht	
+new	neu	
+old	alt	
+beautiful	schön	
+hot	heiß	
+cold	kalt	
+to_be	sein	ich bin, du bist, er ist
+to_have	haben	ich habe, du hast, er hat
+to_go	gehen	by vehicle: fahren
+to_come	kommen	
+to_eat	essen	
+to_drink	trinken	
+to_speak	sprechen	
+to_see	sehen	
+to_hear	hören	
+to_know	wissen	people/places: kennen
+to_want	wollen	polite: ich möchte
+to_live	wohnen	to be alive: leben
+to_sleep	schlafen	
+to_do	machen	also: tun
+to_say	sagen	
+to_read	lesen	
+to_write	schreiben	
+to_learn	lernen	
+to_understand	verstehen	
+to_work	arbeiten	
+to_buy	kaufen	
+to_give	geben	
+to_take	nehmen	
+to_love	lieben	
+to_sing	singen	
+to_play	spielen	
+to_open	öffnen	also: aufmachen
+to_close	schließen	also: zumachen
+to_help	helfen	takes the dative: hilf mir
+to_wait	warten	
+town	die Stadt	
+street	die Straße	Switzerland spells Strasse
+church	die Kirche	
+school	die Schule	
+shop	das Geschäft	also: der Laden
+market	der Markt	
+bank	die Bank	
+hospital	das Krankenhaus	Austria/Switzerland: das Spital
+left	links	
+right	rechts	
+straight_ahead	geradeaus	
+here	hier	
+there	dort	also: da
+near	nah	
+far	weit	
+train	der Zug	
+bus	der Bus	
+car	das Auto	
+ticket	die Fahrkarte	also: das Ticket; Switzerland: das Billett
+station	der Bahnhof	
+airport	der Flughafen	
+plane	das Flugzeug	
+boat	das Boot	ship: das Schiff
+bicycle	das Fahrrad	Switzerland: das Velo
+road	die Straße	
+map	die Karte	town map: der Stadtplan
+passport	der Reisepass	
+hotel	das Hotel	
+luggage	das Gepäck	
+journey	die Reise	
+sun	die Sonne	
+rain	der Regen	
+snow	der Schnee	
+wind	der Wind	
+sky	der Himmel	also "heaven"
+cloud	die Wolke	
+sea	das Meer	also: die See
+river	der Fluss	
+mountain	der Berg	
+tree	der Baum	
+flower	die Blume	
+forest	der Wald	
+lake	der See	note: die See = the sea
+island	die Insel	
+weather	das Wetter	
+shirt	das Hemd	
+shoe	der Schuh	
+coat	der Mantel	
+hat	der Hut	
+dress	das Kleid	
+trousers	die Hose	singular in German
+money	das Geld	
+price	der Preis	
+cheap	billig	also: günstig
+expensive	teuer	
+how_much	wie viel kostet das?	
+receipt	die Quittung	till receipt: der Kassenbon
+size	die Größe	
+gift	das Geschenk	
+bag	die Tasche	plastic bag: die Tüte; South: das Sackerl/der Sack
+work	die Arbeit	
+office	das Büro	
+teacher	der Lehrer	f. die Lehrerin
+student	der Student	f. die Studentin; school pupil: der Schüler
+university	die Universität	informal: die Uni
+lesson	die Lektion	school period: die Stunde
+question	die Frage	
+answer	die Antwort	
+word	das Wort	
+language	die Sprache	
+computer	der Computer	
+phone	das Telefon	mobile: das Handy; Switzerland: das Natel
+pen	der Kuli	also: der Stift
+paper	das Papier	
+exam	die Prüfung	
+happy	glücklich	pleased: froh
+sad	traurig	
+tired	müde	
+i_am_hungry	ich habe Hunger	
+i_am_thirsty	ich habe Durst	
+angry	wütend	also: böse, sauer (informal)
+fear	die Angst	
+love	die Liebe	
+i_love_you	ich liebe dich	softer: ich hab dich lieb
+i_miss_you	ich vermisse dich	also: du fehlst mir
+proud	stolz	
+calm	ruhig	
+kiss	der Kuss	
+smile	das Lächeln	
+dream	der Traum	
+day	der Tag	
+week	die Woche	
+month	der Monat	
+year	das Jahr	
+today	heute	
+tomorrow	morgen	
+yesterday	gestern	
+now	jetzt	
+morning	der Morgen	
+evening	der Abend	
+monday	Montag	
+saturday	Samstag	North also: Sonnabend
+sunday	Sonntag	
+hour	die Stunde	o'clock: Uhr
+always	immer	
+what	was?	
+who	wer?	
+where	wo?	where to: wohin? where from: woher?
+when	wann?	
+why	warum?	
+how	wie?	
+which	welche?	welcher/welche/welches
+and	und	
+but	aber	
+or	oder	
+because	weil	verb goes to the end; also: denn (normal order)
+with	mit	+ dative
+without	ohne	+ accusative
+very	sehr	
+also	auch	
+dog	der Hund	
+cat	die Katze	
+horse	das Pferd	
+cow	die Kuh	
+bird	der Vogel	
+pig	das Schwein	
+sheep	das Schaf	
+hen	das Huhn	hen specifically: die Henne
+mouse	die Maus	
+fox	der Fuchs	
+farm	der Bauernhof	
+field	das Feld	
+village	das Dorf	
+bridge	die Brücke	
+castle	die Burg	palace: das Schloss
+song	das Lied	
+music	die Musik	
+dance	der Tanz	
+story	die Geschichte	also: die Erzählung
+festival	das Fest	music festival: das Festival
+tradition	die Tradition	
+history	die Geschichte	same word as "story"
+ancestor	der Vorfahr	pl. die Vorfahren
+homeland	die Heimat	a key cultural word: home region
+poem	das Gedicht	
+game	das Spiel	
+holiday	der Urlaub	school holidays: die Ferien
+christmas	Weihnachten	
+birthday	der Geburtstag	
+cheers	prost!	also: zum Wohl!

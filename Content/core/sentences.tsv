@@ -1,0 +1,67 @@
+id	set	category	english
+u01a	lesson	u01	Hello, how are you?
+u01b	lesson	u01	Thank you, I am fine.
+u02a	lesson	u02	She is my friend.
+u02b	lesson	u02	He is a good man.
+u03a	lesson	u03	This is my family.
+u03b	lesson	u03	My brother has two children.
+u04a	lesson	u04	I am twenty years old.
+u04b	lesson	u04	The ticket costs ten euros.
+u05a	lesson	u05	I would like a coffee, please.
+u05b	lesson	u05	The soup is hot.
+u06a	lesson	u06	The house has a big garden.
+u06b	lesson	u06	Where is the key?
+u07a	lesson	u07	My head hurts.
+u07b	lesson	u07	I need a doctor.
+u08a	lesson	u08	The sky is blue.
+u08b	lesson	u08	The new house is beautiful.
+u09a	lesson	u09	I want to eat now.
+u09b	lesson	u09	We are going home.
+u10a	lesson	u10	I am learning a new language.
+u10b	lesson	u10	Can you help me, please?
+u11a	lesson	u11	Where is the church?
+u11b	lesson	u11	The shop is on the left.
+u12a	lesson	u12	The train leaves at eight o'clock.
+u12b	lesson	u12	I have my passport.
+u13a	lesson	u13	It is raining today.
+u13b	lesson	u13	The sea is cold.
+u14a	lesson	u14	How much does this coat cost?
+u14b	lesson	u14	That is too expensive.
+u15a	lesson	u15	I work in an office.
+u15b	lesson	u15	I don't understand the question.
+u16a	lesson	u16	I am very happy.
+u16b	lesson	u16	I miss my family.
+u17a	lesson	u17	Today is Monday.
+u17b	lesson	u17	See you tomorrow!
+u18a	lesson	u18	Where do you live?
+u18b	lesson	u18	I am tired because I work a lot.
+u19a	lesson	u19	The dog is in the garden.
+u19b	lesson	u19	The cat is sleeping.
+u20a	lesson	u20	We sing a song together.
+u20b	lesson	u20	My ancestors came from this village.
+sp01	secret	family	Dinner is ready!
+sp02	secret	family	Did you sleep well?
+sp03	secret	family	Call me when you get home.
+sp04	secret	friends	What are you doing tonight?
+sp05	secret	friends	Let's go!
+sp06	secret	friends	That's a great idea.
+sp07	secret	emotions	I'm so proud of you.
+sp08	secret	emotions	Don't worry.
+sp09	secret	emotions	I'm sorry, that was my fault.
+sp10	secret	compliments	You look great today.
+sp11	secret	compliments	You are very kind.
+sp12	secret	compliments	This food is delicious.
+sp13	secret	jokes	I'm not lazy, I'm saving energy.
+sp14	secret	jokes	My cat is the boss of this house.
+sp15	secret	casual	No problem.
+sp16	secret	casual	See you later!
+sp17	secret	casual	Really?
+sp18	secret	thoughts	I'm learning the language of my ancestors.
+sp19	secret	thoughts	Can you say that again, slowly?
+sp20	secret	family	I love you all.
+st01	story	village	Anna travels to her grandmother's village.
+st02	story	village	The village has an old church and a small market.
+st03	story	village	At the market she buys bread and cheese.
+st04	story	village	An old man asks: "Where are you from?"
+st05	story	village	Anna answers: "My family comes from here."
+st06	story	village	He smiles and says: "Welcome home."

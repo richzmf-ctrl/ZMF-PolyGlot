@@ -1,0 +1,32 @@
+# Xcode / build
+build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+*.ipa
+*.xcarchive
+.swiftpm/
+.build/
+
+# Native inference frameworks are downloaded and checksum-verified by scripts/fetch-vendor.sh
+Vendor/*.xcframework
+Vendor/*.zip
+
+# Never commit private data
+*.p12
+*.mobileprovision
+*.cer
+*.pem
+*.key
+.env
+secrets/
+**/heritage-profile*.json
+**/*voice*.wav
+**/*-conds.safetensors
+*.gguf
+ggml-*.bin
+
+.DS_Store
+__pycache__/
+App/Info.plist

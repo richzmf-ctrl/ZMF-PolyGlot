@@ -1,0 +1,301 @@
+id	term	note
+hello	ahoj	formal: dobrý deň
+goodbye	dovidenia	informal: ahoj, čau
+good_morning	dobré ráno	
+good_evening	dobrý večer	
+good_night	dobrú noc	
+please	prosím	also "you're welcome" and "pardon?"
+thank_you	ďakujem	
+yes	áno	informal: hej
+no	nie	
+sorry	prepáč	formal: prepáčte, pardon
+excuse_me	prepáčte	
+welcome	vitajte	informal: vitaj
+how_are_you	ako sa máš?	formal: ako sa máte?
+fine	mám sa dobre	
+my_name_is	volám sa …	
+i	ja	
+you	ty	formal/plural: vy
+he	on	
+she	ona	
+we	my	
+they	oni	feminine/neuter: ony
+man	muž	
+woman	žena	
+child	dieťa	pl. deti
+boy	chlapec	
+girl	dievča	
+friend	priateľ	f. priateľka; informal: kamarát
+person	človek	pl. ľudia
+name	meno	
+neighbour	sused	f. suseda
+family	rodina	
+mother	matka	informal: mama
+father	otec	informal: ocko
+brother	brat	
+sister	sestra	
+son	syn	
+daughter	dcéra	
+grandmother	stará mama	informal: babka
+grandfather	starý otec	informal: dedko
+uncle	strýko	mother's brother: ujo
+aunt	teta	
+cousin	bratranec	f. sesternica
+husband	manžel	
+wife	manželka	
+parents	rodičia	
+one	jeden	f. jedna, n. jedno
+two	dva	f./n. dve
+three	tri	
+four	štyri	
+five	päť	
+six	šesť	
+seven	sedem	
+eight	osem	
+nine	deväť	
+ten	desať	
+eleven	jedenásť	
+twelve	dvanásť	
+twenty	dvadsať	
+hundred	sto	
+thousand	tisíc	
+bread	chlieb	
+water	voda	
+coffee	káva	
+tea	čaj	
+milk	mlieko	
+cheese	syr	sheep cheese: bryndza
+meat	mäso	
+fish	ryba	
+apple	jablko	
+beer	pivo	
+wine	víno	
+soup	polievka	
+egg	vajce	
+butter	maslo	
+potato	zemiak	
+house	dom	
+room	izba	
+kitchen	kuchyňa	
+door	dvere	plural only
+window	okno	
+table	stôl	
+chair	stolička	
+bed	posteľ	
+key	kľúč	
+garden	záhrada	
+bathroom	kúpeľňa	
+roof	strecha	
+wall	stena	
+lamp	lampa	
+book	kniha	
+head	hlava	
+eye	oko	pl. oči
+ear	ucho	pl. uši
+nose	nos	
+mouth	ústa	plural only
+hand	ruka	same word for arm
+foot	noha	same word for leg
+heart	srdce	
+tooth	zub	
+arm	ruka	
+leg	noha	
+doctor	lekár	f. lekárka
+ill	chorý	
+pain	bolesť	
+medicine	liek	
+red	červený	
+blue	modrý	
+green	zelený	
+yellow	žltý	
+white	biely	
+black	čierny	
+big	veľký	
+small	malý	
+good	dobrý	
+bad	zlý	
+new	nový	
+old	starý	
+beautiful	pekný	also: krásny
+hot	horúci	
+cold	studený	weather: chladný
+to_be	byť	som, si, je
+to_have	mať	mám, máš, má
+to_go	ísť	idem, ideš, ide
+to_come	prísť	
+to_eat	jesť	
+to_drink	piť	
+to_speak	hovoriť	
+to_see	vidieť	
+to_hear	počuť	
+to_know	vedieť	people/places: poznať
+to_want	chcieť	polite: chcel(a) by som
+to_live	bývať	to be alive: žiť
+to_sleep	spať	
+to_do	robiť	
+to_say	povedať	
+to_read	čítať	
+to_write	písať	
+to_learn	učiť sa	
+to_understand	rozumieť	
+to_work	pracovať	
+to_buy	kúpiť	
+to_give	dať	
+to_take	vziať	
+to_love	milovať	also "to like": mať rád
+to_sing	spievať	
+to_play	hrať	
+to_open	otvoriť	
+to_close	zatvoriť	
+to_help	pomôcť	
+to_wait	čakať	
+town	mesto	
+street	ulica	
+church	kostol	
+school	škola	
+shop	obchod	
+market	trh	
+bank	banka	
+hospital	nemocnica	
+left	vľavo	
+right	vpravo	
+straight_ahead	rovno	
+here	tu	
+there	tam	
+near	blízko	
+far	ďaleko	
+train	vlak	
+bus	autobus	
+car	auto	
+ticket	lístok	
+station	stanica	
+airport	letisko	
+plane	lietadlo	
+boat	loď	
+bicycle	bicykel	
+road	cesta	
+map	mapa	
+passport	pas	
+hotel	hotel	
+luggage	batožina	
+journey	cesta	same word as "road"
+sun	slnko	
+rain	dážď	
+snow	sneh	
+wind	vietor	
+sky	obloha	also: nebo
+cloud	oblak	
+sea	more	
+river	rieka	
+mountain	hora	
+tree	strom	
+flower	kvet	
+forest	les	
+lake	jazero	
+island	ostrov	
+weather	počasie	
+shirt	košeľa	
+shoe	topánka	
+coat	kabát	
+hat	klobúk	
+dress	šaty	plural only
+trousers	nohavice	plural only
+money	peniaze	plural only
+price	cena	
+cheap	lacný	
+expensive	drahý	
+how_much	koľko to stojí?	
+receipt	bloček	formal: pokladničný doklad
+size	veľkosť	
+gift	darček	
+bag	taška	
+work	práca	
+office	kancelária	
+teacher	učiteľ	f. učiteľka
+student	študent	f. študentka
+university	univerzita	
+lesson	lekcia	
+question	otázka	
+answer	odpoveď	
+word	slovo	
+language	jazyk	also "tongue"
+computer	počítač	
+phone	telefón	mobile: mobil
+pen	pero	
+paper	papier	
+exam	skúška	
+happy	šťastný	
+sad	smutný	
+tired	unavený	
+i_am_hungry	som hladný	f. som hladná
+i_am_thirsty	som smädný	f. som smädná
+angry	nahnevaný	
+fear	strach	
+love	láska	
+i_love_you	ľúbim ťa	also: milujem ťa
+i_miss_you	chýbaš mi	literally "you are missing to me"
+proud	hrdý	
+calm	pokojný	
+kiss	bozk	informal: pusa
+smile	úsmev	
+dream	sen	
+day	deň	
+week	týždeň	
+month	mesiac	also "moon"
+year	rok	
+today	dnes	
+tomorrow	zajtra	
+yesterday	včera	
+now	teraz	
+morning	ráno	
+evening	večer	
+monday	pondelok	
+saturday	sobota	
+sunday	nedeľa	
+hour	hodina	
+always	vždy	
+what	čo?	
+who	kto?	
+where	kde?	where to: kam?
+when	kedy?	
+why	prečo?	
+how	ako?	
+which	ktorý?	
+and	a	
+but	ale	
+or	alebo	
+because	pretože	
+with	s	before s/z/š/ž: so
+without	bez	
+very	veľmi	
+also	tiež	
+dog	pes	
+cat	mačka	
+horse	kôň	
+cow	krava	
+bird	vták	
+pig	prasa	
+sheep	ovca	
+hen	sliepka	
+mouse	myš	
+fox	líška	
+farm	farma	also: gazdovstvo
+field	pole	
+village	dedina	
+bridge	most	
+castle	hrad	chateau: zámok
+song	pieseň	
+music	hudba	
+dance	tanec	
+story	príbeh	fairy tale: rozprávka
+festival	slávnosť	also: festival
+tradition	tradícia	
+history	história	also: dejiny
+ancestor	predok	pl. predkovia
+homeland	vlasť	also: domovina
+poem	báseň	
+game	hra	
+holiday	dovolenka	school holidays: prázdniny
+christmas	Vianoce	
+birthday	narodeniny	
+cheers	na zdravie!	

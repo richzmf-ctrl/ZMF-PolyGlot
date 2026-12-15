@@ -1,0 +1,179 @@
+name: Build iOS (ZMF Polyglot)
+
+on:
+  push:
+    branches: ["main", "claude/**"]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      run_ui_tests:
+        description: "Run simulator UI tests"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-ios-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  APP_VERSION: "0.1.0"
+  SCHEME: ZMFPolyglot
+
+jobs:
+  build:
+    name: Validate, test, archive, package
+    runs-on: macos-15
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          set -euo pipefail
+          ls -d /Applications/Xcode*.app || true
+          # Prefer the newest stable Xcode 16.x/26.x installed on the runner (no betas / RCs).
+          XC=$(ls -d /Applications/Xcode_*.app | grep -viE 'beta|rc|release_candidate' | sort -V | tail -1)
+          echo "Selecting $XC"
+          sudo xcode-select -s "$XC/Contents/Developer"
+          xcodebuild -version | tee -a build-report.txt
+          swift --version
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Validate language content
+        run: |
+          python3 scripts/validate_content.py --report build/content-report.md
+          cat build/content-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Privacy scan (no secrets / private data in repository)
+        run: python3 scripts/privacy_scan.py
+
+      - name: Fetch pinned native inference frameworks (llama.cpp, whisper.cpp)
+        run: scripts/fetch-vendor.sh
+
+      - name: Generate Xcode project
+        run: xcodegen generate --spec project.yml
+
+      - name: Resolve Swift packages
+        run: |
+          set -o pipefail
+          xcodebuild -resolvePackageDependencies -project ZMFPolyglot.xcodeproj -scheme "$SCHEME" -clonedSourcePackagesDirPath build/SourcePackages | tail -40
+          mkdir -p build/reports
+          cp ZMFPolyglot.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved build/reports/Package.resolved || true
+
+      - name: Pick simulator
+        id: sim
+        run: |
+          set -euo pipefail
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json,sys
+          d=json.load(sys.stdin)["devices"]
+          best=None
+          for rt,devs in d.items():
+              if "iOS" not in rt: continue
+              for x in devs:
+                  if x["name"]=="iPhone 16 Pro": best=(rt,x["udid"],x["name"])
+                  elif best is None and x["name"].startswith("iPhone"): best=(rt,x["udid"],x["name"])
+          print(best[1] if best else "")
+          print(best, file=sys.stderr)')
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+
+      - name: Unit tests (iOS Simulator)
+        run: |
+          set -o pipefail
+          xcodebuild test -project ZMFPolyglot.xcodeproj -scheme "$SCHEME" \
+            -destination "id=${{ steps.sim.outputs.udid }}" \
+            -clonedSourcePackagesDirPath build/SourcePackages \
+            -only-testing:ZMFPolyglotTests \
+            -resultBundlePath build/reports/UnitTests.xcresult \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build/reports/unit-tests.log | grep -E "Test Case|error:|warning: unable|\*\* TEST|Executed" | tail -200
+
+      - name: UI tests (iOS Simulator)
+        if: github.event_name != 'workflow_dispatch' || inputs.run_ui_tests
+        run: |
+          set -o pipefail
+          xcodebuild test -project ZMFPolyglot.xcodeproj -scheme "$SCHEME" \
+            -destination "id=${{ steps.sim.outputs.udid }}" \
+            -clonedSourcePackagesDirPath build/SourcePackages \
+            -only-testing:ZMFPolyglotUITests \
+            -resultBundlePath build/reports/UITests.xcresult \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee build/reports/ui-tests.log | grep -E "Test Case|error:|\*\* TEST|Executed" | tail -100
+
+      - name: Detect signing credentials
+        id: signing
+        env:
+          P12: ${{ secrets.IOS_CERTIFICATE_P12_BASE64 }}
+          PROFILE: ${{ secrets.IOS_PROVISIONING_PROFILE_BASE64 }}
+        run: |
+          if [ -n "$P12" ] && [ -n "$PROFILE" ]; then echo "signed=true" >> "$GITHUB_OUTPUT"; else echo "signed=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Install signing certificate and profile
+        if: steps.signing.outputs.signed == 'true'
+        env:
+          P12: ${{ secrets.IOS_CERTIFICATE_P12_BASE64 }}
+          P12_PASSWORD: ${{ secrets.IOS_CERTIFICATE_PASSWORD }}
+          PROFILE: ${{ secrets.IOS_PROVISIONING_PROFILE_BASE64 }}
+        run: scripts/ci-install-signing.sh
+
+      - name: Archive (iOS arm64, Release)
+        env:
+          SIGNED: ${{ steps.signing.outputs.signed }}
+          TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
+        run: |
+          set -o pipefail
+          if [ "$SIGNED" = "true" ]; then
+            SIGN_ARGS=(DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="Apple Distribution" PROVISIONING_PROFILE_SPECIFIER="$(cat build/profile-name.txt)")
+          else
+            SIGN_ARGS=(CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="")
+          fi
+          xcodebuild archive -project ZMFPolyglot.xcodeproj -scheme "$SCHEME" \
+            -configuration Release -destination "generic/platform=iOS" \
+            -clonedSourcePackagesDirPath build/SourcePackages \
+            -archivePath build/ZMFPolyglot.xcarchive ARCHS=arm64 "${SIGN_ARGS[@]}" 2>&1 \
+            | tee build/reports/archive.log | grep -E "error:|\*\* ARCHIVE|BUILD" | tail -100
+
+      - name: Package IPA
+        env:
+          SIGNED: ${{ steps.signing.outputs.signed }}
+          TEAM_ID: ${{ secrets.IOS_TEAM_ID }}
+        run: scripts/package-ipa.sh "$SIGNED"
+
+      - name: Build summary
+        if: always()
+        run: |
+          {
+            echo "## ZMF Polyglot build"
+            echo ""
+            echo "- Xcode: $(xcodebuild -version | head -1)"
+            echo "- Signed IPA: ${{ steps.signing.outputs.signed }}"
+            ls -la build/dist 2>/dev/null | sed 's/^/    /' || echo "- No IPA produced"
+            [ -f build/dist/SHA256SUMS.txt ] && { echo '```'; cat build/dist/SHA256SUMS.txt; echo '```'; }
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload IPA
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZMFPolyglot-${{ env.APP_VERSION }}-ipa
+          path: build/dist/
+          if-no-files-found: error
+
+      - name: Upload build reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZMFPolyglot-${{ env.APP_VERSION }}-build-reports
+          path: |
+            build/reports/
+            build/content-report.md
+            build-report.txt
+          if-no-files-found: warn
+
+      - name: Remove signing keychain
+        if: always() && steps.signing.outputs.signed == 'true'
+        run: security delete-keychain build.keychain || true

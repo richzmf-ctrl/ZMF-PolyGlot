@@ -1,0 +1,301 @@
+id	unit	english	pos
+hello	u01	hello	expression
+goodbye	u01	goodbye	expression
+good_morning	u01	good morning	expression
+good_evening	u01	good evening	expression
+good_night	u01	good night	expression
+please	u01	please	expression
+thank_you	u01	thank you	expression
+yes	u01	yes	particle
+no	u01	no	particle
+sorry	u01	sorry	expression
+excuse_me	u01	excuse me	expression
+welcome	u01	welcome! (greeting)	expression
+how_are_you	u01	how are you?	expression
+fine	u01	(I'm) fine / well	expression
+my_name_is	u01	my name is …	expression
+i	u02	I	pronoun
+you	u02	you (singular, informal)	pronoun
+he	u02	he	pronoun
+she	u02	she	pronoun
+we	u02	we	pronoun
+they	u02	they	pronoun
+man	u02	man	noun
+woman	u02	woman	noun
+child	u02	child	noun
+boy	u02	boy	noun
+girl	u02	girl	noun
+friend	u02	friend	noun
+person	u02	person	noun
+name	u02	name	noun
+neighbour	u02	neighbour	noun
+family	u03	family	noun
+mother	u03	mother	noun
+father	u03	father	noun
+brother	u03	brother	noun
+sister	u03	sister	noun
+son	u03	son	noun
+daughter	u03	daughter	noun
+grandmother	u03	grandmother	noun
+grandfather	u03	grandfather	noun
+uncle	u03	uncle	noun
+aunt	u03	aunt	noun
+cousin	u03	cousin	noun
+husband	u03	husband	noun
+wife	u03	wife	noun
+parents	u03	parents	noun
+one	u04	one	number
+two	u04	two	number
+three	u04	three	number
+four	u04	four	number
+five	u04	five	number
+six	u04	six	number
+seven	u04	seven	number
+eight	u04	eight	number
+nine	u04	nine	number
+ten	u04	ten	number
+eleven	u04	eleven	number
+twelve	u04	twelve	number
+twenty	u04	twenty	number
+hundred	u04	hundred	number
+thousand	u04	thousand	number
+bread	u05	bread	noun
+water	u05	water	noun
+coffee	u05	coffee	noun
+tea	u05	tea	noun
+milk	u05	milk	noun
+cheese	u05	cheese	noun
+meat	u05	meat	noun
+fish	u05	fish	noun
+apple	u05	apple	noun
+beer	u05	beer	noun
+wine	u05	wine	noun
+soup	u05	soup	noun
+egg	u05	egg	noun
+butter	u05	butter	noun
+potato	u05	potato	noun
+house	u06	house	noun
+room	u06	room	noun
+kitchen	u06	kitchen	noun
+door	u06	door	noun
+window	u06	window	noun
+table	u06	table	noun
+chair	u06	chair	noun
+bed	u06	bed	noun
+key	u06	key	noun
+garden	u06	garden	noun
+bathroom	u06	bathroom	noun
+roof	u06	roof	noun
+wall	u06	wall	noun
+lamp	u06	lamp	noun
+book	u06	book	noun
+head	u07	head	noun
+eye	u07	eye	noun
+ear	u07	ear	noun
+nose	u07	nose	noun
+mouth	u07	mouth	noun
+hand	u07	hand	noun
+foot	u07	foot	noun
+heart	u07	heart	noun
+tooth	u07	tooth	noun
+arm	u07	arm	noun
+leg	u07	leg	noun
+doctor	u07	doctor	noun
+ill	u07	ill / sick	adjective
+pain	u07	pain	noun
+medicine	u07	medicine	noun
+red	u08	red	adjective
+blue	u08	blue	adjective
+green	u08	green	adjective
+yellow	u08	yellow	adjective
+white	u08	white	adjective
+black	u08	black	adjective
+big	u08	big	adjective
+small	u08	small	adjective
+good	u08	good	adjective
+bad	u08	bad	adjective
+new	u08	new	adjective
+old	u08	old	adjective
+beautiful	u08	beautiful	adjective
+hot	u08	hot	adjective
+cold	u08	cold	adjective
+to_be	u09	to be	verb
+to_have	u09	to have	verb
+to_go	u09	to go	verb
+to_come	u09	to come	verb
+to_eat	u09	to eat	verb
+to_drink	u09	to drink	verb
+to_speak	u09	to speak	verb
+to_see	u09	to see	verb
+to_hear	u09	to hear	verb
+to_know	u09	to know (a fact)	verb
+to_want	u09	to want	verb
+to_live	u09	to live (reside)	verb
+to_sleep	u09	to sleep	verb
+to_do	u09	to do / to make	verb
+to_say	u09	to say	verb
+to_read	u10	to read	verb
+to_write	u10	to write	verb
+to_learn	u10	to learn	verb
+to_understand	u10	to understand	verb
+to_work	u10	to work	verb
+to_buy	u10	to buy	verb
+to_give	u10	to give	verb
+to_take	u10	to take	verb
+to_love	u10	to love	verb
+to_sing	u10	to sing	verb
+to_play	u10	to play	verb
+to_open	u10	to open	verb
+to_close	u10	to close	verb
+to_help	u10	to help	verb
+to_wait	u10	to wait	verb
+town	u11	town	noun
+street	u11	street	noun
+church	u11	church	noun
+school	u11	school	noun
+shop	u11	shop	noun
+market	u11	market	noun
+bank	u11	bank	noun
+hospital	u11	hospital	noun
+left	u11	(on the) left	adverb
+right	u11	(on the) right	adverb
+straight_ahead	u11	straight ahead	adverb
+here	u11	here	adverb
+there	u11	there	adverb
+near	u11	near	adverb
+far	u11	far	adverb
+train	u12	train	noun
+bus	u12	bus	noun
+car	u12	car	noun
+ticket	u12	ticket	noun
+station	u12	station	noun
+airport	u12	airport	noun
+plane	u12	plane	noun
+boat	u12	boat	noun
+bicycle	u12	bicycle	noun
+road	u12	road	noun
+map	u12	map	noun
+passport	u12	passport	noun
+hotel	u12	hotel	noun
+luggage	u12	luggage	noun
+journey	u12	journey	noun
+sun	u13	sun	noun
+rain	u13	rain	noun
+snow	u13	snow	noun
+wind	u13	wind	noun
+sky	u13	sky	noun
+cloud	u13	cloud	noun
+sea	u13	sea	noun
+river	u13	river	noun
+mountain	u13	mountain	noun
+tree	u13	tree	noun
+flower	u13	flower	noun
+forest	u13	forest	noun
+lake	u13	lake	noun
+island	u13	island	noun
+weather	u13	weather	noun
+shirt	u14	shirt	noun
+shoe	u14	shoe	noun
+coat	u14	coat	noun
+hat	u14	hat	noun
+dress	u14	dress	noun
+trousers	u14	trousers	noun
+money	u14	money	noun
+price	u14	price	noun
+cheap	u14	cheap	adjective
+expensive	u14	expensive	adjective
+how_much	u14	how much (does it cost)?	expression
+receipt	u14	receipt	noun
+size	u14	size	noun
+gift	u14	gift	noun
+bag	u14	bag	noun
+work	u15	work	noun
+office	u15	office	noun
+teacher	u15	teacher	noun
+student	u15	student	noun
+university	u15	university	noun
+lesson	u15	lesson	noun
+question	u15	question	noun
+answer	u15	answer	noun
+word	u15	word	noun
+language	u15	language	noun
+computer	u15	computer	noun
+phone	u15	phone	noun
+pen	u15	pen	noun
+paper	u15	paper	noun
+exam	u15	exam	noun
+happy	u16	happy	adjective
+sad	u16	sad	adjective
+tired	u16	tired	adjective
+i_am_hungry	u16	I am hungry	expression
+i_am_thirsty	u16	I am thirsty	expression
+angry	u16	angry	adjective
+fear	u16	fear	noun
+love	u16	love	noun
+i_love_you	u16	I love you	expression
+i_miss_you	u16	I miss you	expression
+proud	u16	proud	adjective
+calm	u16	calm	adjective
+kiss	u16	kiss	noun
+smile	u16	smile	noun
+dream	u16	dream	noun
+day	u17	day	noun
+week	u17	week	noun
+month	u17	month	noun
+year	u17	year	noun
+today	u17	today	adverb
+tomorrow	u17	tomorrow	adverb
+yesterday	u17	yesterday	adverb
+now	u17	now	adverb
+morning	u17	morning	noun
+evening	u17	evening	noun
+monday	u17	Monday	noun
+saturday	u17	Saturday	noun
+sunday	u17	Sunday	noun
+hour	u17	hour	noun
+always	u17	always	adverb
+what	u18	what?	question
+who	u18	who?	question
+where	u18	where?	question
+when	u18	when?	question
+why	u18	why?	question
+how	u18	how?	question
+which	u18	which?	question
+and	u18	and	conjunction
+but	u18	but	conjunction
+or	u18	or	conjunction
+because	u18	because	conjunction
+with	u18	with	preposition
+without	u18	without	preposition
+very	u18	very	adverb
+also	u18	also	adverb
+dog	u19	dog	noun
+cat	u19	cat	noun
+horse	u19	horse	noun
+cow	u19	cow	noun
+bird	u19	bird	noun
+pig	u19	pig	noun
+sheep	u19	sheep	noun
+hen	u19	hen	noun
+mouse	u19	mouse	noun
+fox	u19	fox	noun
+farm	u19	farm	noun
+field	u19	field	noun
+village	u19	village	noun
+bridge	u19	bridge	noun
+castle	u19	castle	noun
+song	u20	song	noun
+music	u20	music	noun
+dance	u20	dance	noun
+story	u20	story	noun
+festival	u20	festival	noun
+tradition	u20	tradition	noun
+history	u20	history	noun
+ancestor	u20	ancestor	noun
+homeland	u20	homeland	noun
+poem	u20	poem	noun
+game	u20	game	noun
+holiday	u20	holiday	noun
+christmas	u20	Christmas	noun
+birthday	u20	birthday	noun
+cheers	u20	cheers! (toast)	expression

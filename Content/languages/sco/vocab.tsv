@@ -1,0 +1,301 @@
+id	term	note
+hello	hullo	also: hiya, aye aye
+goodbye	cheerio	also: guidbye, see ye efter
+good_morning	guid mornin	
+good_evening	guid evenin	
+good_night	guid nicht	
+please	please	
+thank_you	thank ye	also: ta
+yes	aye	
+no	naw	also: nae (North-East), na
+sorry	sorry	
+excuse_me	excuse me	
+welcome	walcome	
+how_are_you	hoo are ye?	also: hoo's it gaun?, fit like? (North-East)
+fine	A'm fine	also: no bad (not bad)
+my_name_is	ma name's …	
+i	A	also written I
+you	ye	plural: youse, yeez
+he	he	
+she	she	
+we	we	
+they	thay	
+man	man	also: mannie
+woman	wumman	
+child	bairn	West: wean
+boy	laddie	also: loon (North-East)
+girl	lassie	also: quine (North-East)
+friend	pal	also: freend
+person	body	"a body" = a person
+name	name	
+neighbour	neebor	
+family	faimly	
+mother	mither	informal: mam, maw
+father	faither	informal: da
+brother	brither	
+sister	sister	
+son	son	
+daughter	dochter	
+grandmother	granny	
+grandfather	grandad	also: grandfaither, gramps
+uncle	uncle	
+aunt	auntie	
+cousin	cousin	
+husband	man	also: guidman (old)
+wife	wife	also: guidwife (old)
+parents	parents	
+one	ane	also: wan
+two	twa	
+three	three	
+four	fower	
+five	five	
+six	sax	
+seven	seiven	
+eight	aicht	
+nine	nine	
+ten	ten	
+eleven	eleiven	
+twelve	twal	
+twenty	twinty	
+hundred	hunner	
+thousand	thoosand	
+bread	breid	
+water	watter	
+coffee	coffee	
+tea	tea	
+milk	milk	
+cheese	cheese	
+meat	meat	"meat" can also mean food in general
+fish	fish	
+apple	aipple	
+beer	yill	also: beer, pint
+wine	wine	
+soup	broth	also: soup
+egg	egg	
+butter	butter	
+potato	tattie	
+house	hoose	
+room	room	
+kitchen	kitchen	
+door	door	
+window	windae	
+table	table	
+chair	chair	
+bed	bed	
+key	key	
+garden	gairden	
+bathroom	bathroom	
+roof	ruif	
+wall	waw	also: dyke (stone wall)
+lamp	lamp	
+book	buik	
+head	heid	
+eye	ee	plural: een
+ear	lug	
+nose	neb	also: nose
+mouth	mooth	also: gub (informal)
+hand	haund	also: haun
+foot	fit	plural: feet
+heart	hert	
+tooth	tooth	
+arm	airm	
+leg	leg	
+doctor	doctor	
+ill	no weel	also: seik
+pain	pain	sair = sore
+medicine	medicine	
+red	reid	
+blue	blue	
+green	green	
+yellow	yella	
+white	white	
+black	black	
+big	muckle	also: big
+small	wee	
+good	guid	
+bad	bad	also: ill
+new	new	
+old	auld	
+beautiful	bonnie	
+hot	het	
+cold	cauld	
+to_be	tae be	
+to_have	tae hae	
+to_go	tae gang	also: tae gae
+to_come	tae come	
+to_eat	tae eat	
+to_drink	tae drink	
+to_speak	tae speak	also: tae blether (to chat)
+to_see	tae see	
+to_hear	tae hear	
+to_know	tae ken	
+to_want	tae want	
+to_live	tae bide	
+to_sleep	tae sleep	
+to_do	tae dae	
+to_say	tae say	
+to_read	tae read	
+to_write	tae write	
+to_learn	tae lairn	
+to_understand	tae unnerstaun	
+to_work	tae wirk	
+to_buy	tae buy	
+to_give	tae gie	
+to_take	tae tak	
+to_love	tae loe	
+to_sing	tae sing	
+to_play	tae play	
+to_open	tae open	also: tae apen
+to_close	tae shut	also: tae steek
+to_help	tae help	
+to_wait	tae wait	
+town	toun	
+street	street	
+church	kirk	
+school	schuil	
+shop	shop	
+market	mercat	
+bank	bank	
+hospital	hospital	
+left	left	
+right	richt	
+straight_ahead	straucht on	
+here	here	
+there	thare	
+near	near	
+far	faur	
+train	train	
+bus	bus	
+car	caur	
+ticket	ticket	
+station	station	
+airport	airport	
+plane	plane	
+boat	boat	
+bicycle	bike	
+road	road	
+map	map	
+passport	passport	
+hotel	hotel	
+luggage	luggage	
+journey	journey	also: jaunt (a trip out)
+sun	sun	
+rain	rain	smirr = fine drizzle
+snow	snaw	
+wind	wind	
+sky	lift	also: sky
+cloud	clood	
+sea	sea	
+river	river	also: watter (in names)
+mountain	ben	also: hill
+tree	tree	
+flower	flooer	
+forest	wid	
+lake	loch	
+island	island	also: isle
+weather	weather	dreich = dull and wet
+shirt	sark	
+shoe	shae	plural: shuin
+coat	coat	
+hat	bunnet	also: hat
+dress	frock	
+trousers	breeks	
+money	siller	also: money
+price	price	
+cheap	cheap	
+expensive	dear	
+how_much	hoo much is it?	
+receipt	receipt	
+size	size	
+gift	praisent	
+bag	bag	also: poke (paper bag)
+work	wark	
+office	office	
+teacher	teacher	old: dominie
+student	student	
+university	university	also: uni
+lesson	lesson	
+question	question	also: speir (to ask)
+answer	answer	
+word	wird	
+language	leid	
+computer	computer	
+phone	phone	
+pen	pen	
+paper	paper	
+exam	exam	
+happy	happy	also: blithe
+sad	sad	also: dowie
+tired	wabbit	also: forfochten (exhausted)
+i_am_hungry	A'm hungert	also: A'm stervin
+i_am_thirsty	A'm drouthy	
+angry	ragin	also: crabbit (grumpy)
+fear	fear	feart = afraid
+love	luve	
+i_love_you	A loe ye	
+i_miss_you	A miss ye	
+proud	prood	
+calm	calm	
+kiss	kiss	also: bosie (cuddle)
+smile	smile	
+dream	dream	dwam = daydream, daze
+day	day	
+week	week	also: ouk
+month	month	
+year	year	
+today	the day	
+tomorrow	the morn	
+yesterday	yesterday	yestreen = yesterday evening
+now	noo	
+morning	mornin	
+evening	evenin	
+monday	Monanday	
+saturday	Seturday	
+sunday	Sunday	also: Sabbath
+hour	oor	
+always	aye	also: ayeweys
+what	whit?	North-East: fit?
+who	wha?	North-East: fa?
+where	whaur?	North-East: far?
+when	whan?	
+why	how?	"how" commonly means "why" in Scots; also: why
+how	hoo?	
+which	whilk?	
+and	an	
+but	but	
+or	or	
+because	acause	also: because
+with	wi	
+without	wioot	
+very	gey	also: awfie, pure (informal)
+also	an aw	
+dog	dug	
+cat	cat	also: baudrons (old)
+horse	horse	also: cuddy (donkey/horse)
+cow	coo	
+bird	burd	
+pig	pig	also: grumphie
+sheep	sheep	ewe: yowe
+hen	hen	"hen" is also an affectionate address in Glasgow
+mouse	moose	
+fox	tod	
+farm	ferm	
+field	park	
+village	clachan	also: village
+bridge	brig	
+castle	castle	
+song	sang	
+music	muisic	
+dance	dance	also: ceilidh (social dance gathering)
+story	story	
+festival	gaitherin	also: festival
+tradition	tradeetion	
+history	history	
+ancestor	forebear	
+homeland	hameland	
+poem	poem	
+game	gemme	
+holiday	holiday	
+christmas	Christmas	also: Yule
+birthday	birthday	
+cheers	slàinte!	also: here's tae ye!

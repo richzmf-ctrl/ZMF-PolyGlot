@@ -1,0 +1,31 @@
+lang	a	b	contrast	note
+fr	rue	roue	/y/ vs /u/	Round your lips for both; tongue forward for rue, back for roue.
+fr	dessus	dessous	/y/ vs /u/	Same contrast in a two-syllable word.
+fr	vin	vent	/ɛ̃/ vs /ɑ̃/	Two different nasal vowels; vent is further back and more open.
+fr	poisson	poison	/s/ vs /z/	Double s is voiceless; single s between vowels is voiced.
+nl	man	maan	/ɑ/ vs /aː/	Short back vowel vs long front vowel.
+nl	wil	wiel	/ɪ/ vs /i/	Lax short vowel vs tense vowel.
+nl	pot	poot	/ɔ/ vs /oː/	Short open o vs long close o (often slightly diphthongised in the Netherlands).
+nl	lijken	luiken	/ɛi/ vs /œy/	Spread lips for ij, rounded lips for ui.
+de	Staat	Stadt	/aː/ vs /a/	Vowel length changes the word.
+de	lesen	lösen	/eː/ vs /øː/	Same tongue position; round the lips for ö.
+de	fühlen	füllen	/yː/ vs /ʏ/	Long tense vs short lax ü.
+de	Kuchen	Küchen	/uː/ vs /ʏ/	Back rounded vs front rounded vowel.
+it	pala	palla	/l/ vs /lː/	Double consonants are held longer.
+it	fato	fatto	/t/ vs /tː/	Hold the closure for tt.
+it	caro	carro	/r/ vs /rː/	A single tap vs a trilled double r.
+it	sete	sette	/t/ vs /tː/	Geminate t after a short stressed vowel.
+da	hun	hund	no stød vs stød	hund has stød (a creaky glottal interruption); the d is silent.
+da	ven	vend	no stød vs stød	vend has stød; the d is silent.
+en	put	putt	FOOT vs STRUT	Distinct in South-East England; identical in much of Northern England and the Midlands.
+en	ship	sheep	/ɪ/ vs /iː/	Short lax vs long tense vowel.
+en	three	free	/θ/ vs /f/	TH-fronting merges these in many London and South-East accents.
+en	hair	air	/h/ vs none	H-dropping is common in Yorkshire, the Midlands and London speech.
+hu	kor	kór	/o/ vs /oː/	The accent mark means a long vowel.
+hu	tör	tőr	/ø/ vs /øː/	Double acute accent: long ö.
+hu	megy	meggy	/ɟ/ vs /ɟː/	Double consonant letters are held longer.
+sk	rad	rád	/a/ vs /aː/	The acute accent (dĺžeň) marks length.
+sk	kosa	koza	/s/ vs /z/	Voiceless vs voiced.
+cy	ci	chi	/k/ vs /χ/	ch is a rasping sound at the back of the mouth.
+gd	bata	bàta	/a/ vs /aː/	The grave accent marks a long vowel: bata (stick), bàta (boat).
+ga	fear	féar	/a/ vs /eː/	The síneadh fada changes the vowel: fear (man), féar (grass).

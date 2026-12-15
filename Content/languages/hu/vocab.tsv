@@ -1,0 +1,301 @@
+id	term	note
+hello	szia	to several people: sziasztok; formal: jó napot (kívánok)
+goodbye	viszontlátásra	informal: szia, viszlát
+good_morning	jó reggelt	
+good_evening	jó estét	
+good_night	jó éjszakát	
+please	kérem	informal: kérlek
+thank_you	köszönöm	informal: köszi
+yes	igen	
+no	nem	
+sorry	bocsánat	also: elnézést
+excuse_me	elnézést	
+welcome	isten hozott	formal: isten hozta; plural: isten hozott titeket
+how_are_you	hogy vagy?	formal: hogy van?
+fine	jól vagyok	
+my_name_is	… vagyok	also: a nevem …
+i	én	
+you	te	formal: ön / maga
+he	ő	no gender distinction
+she	ő	no gender distinction
+we	mi	
+they	ők	
+man	férfi	
+woman	nő	
+child	gyerek	
+boy	fiú	
+girl	lány	
+friend	barát	f. barátnő (also "girlfriend")
+person	ember	
+name	név	possessive: nevem (my name)
+neighbour	szomszéd	
+family	család	
+mother	anya	informal: anyu
+father	apa	informal: apu
+brother	fiútestvér	older: báty; younger: öcs
+sister	lánytestvér	older: nővér; younger: húg
+son	fia (vkinek)	"son" as a relation; also: fiú
+daughter	lánya (vkinek)	"daughter" as a relation; also: lány
+grandmother	nagymama	
+grandfather	nagypapa	
+uncle	nagybácsi	
+aunt	nagynéni	
+cousin	unokatestvér	
+husband	férj	
+wife	feleség	
+parents	szülők	
+one	egy	
+two	kettő	before nouns: két
+three	három	
+four	négy	
+five	öt	
+six	hat	
+seven	hét	also "week"
+eight	nyolc	
+nine	kilenc	
+ten	tíz	
+eleven	tizenegy	
+twelve	tizenkettő	
+twenty	húsz	21+: huszonegy
+hundred	száz	
+thousand	ezer	
+bread	kenyér	
+water	víz	
+coffee	kávé	
+tea	tea	
+milk	tej	
+cheese	sajt	
+meat	hús	
+fish	hal	
+apple	alma	
+beer	sör	
+wine	bor	
+soup	leves	
+egg	tojás	
+butter	vaj	
+potato	krumpli	formal: burgonya
+house	ház	
+room	szoba	
+kitchen	konyha	
+door	ajtó	
+window	ablak	
+table	asztal	
+chair	szék	
+bed	ágy	
+key	kulcs	
+garden	kert	
+bathroom	fürdőszoba	
+roof	tető	
+wall	fal	
+lamp	lámpa	
+book	könyv	
+head	fej	
+eye	szem	
+ear	fül	
+nose	orr	
+mouth	száj	
+hand	kéz	
+foot	láb	same word for leg
+heart	szív	
+tooth	fog	
+arm	kar	
+leg	láb	
+doctor	orvos	
+ill	beteg	
+pain	fájdalom	
+medicine	gyógyszer	
+red	piros	deep red: vörös
+blue	kék	
+green	zöld	
+yellow	sárga	
+white	fehér	
+black	fekete	
+big	nagy	
+small	kicsi	before nouns: kis
+good	jó	
+bad	rossz	
+new	új	
+old	régi	of people/age: öreg
+beautiful	szép	
+hot	forró	
+cold	hideg	
+to_be	lenni	van (is); vagyok (I am)
+to_have	van nekem	"to me there is"; possession is expressed with suffixes
+to_go	menni	
+to_come	jönni	
+to_eat	enni	
+to_drink	inni	
+to_speak	beszélni	
+to_see	látni	
+to_hear	hallani	
+to_know	tudni	people: ismerni
+to_want	akarni	polite: szeretnék (I would like)
+to_live	lakni	to be alive: élni
+to_sleep	aludni	
+to_do	csinálni	
+to_say	mondani	
+to_read	olvasni	
+to_write	írni	
+to_learn	tanulni	
+to_understand	érteni	
+to_work	dolgozni	
+to_buy	venni	also: vásárolni
+to_give	adni	
+to_take	venni	
+to_love	szeretni	also "to like"
+to_sing	énekelni	
+to_play	játszani	
+to_open	kinyitni	
+to_close	becsukni	
+to_help	segíteni	
+to_wait	várni	
+town	város	
+street	utca	
+church	templom	
+school	iskola	
+shop	bolt	also: üzlet
+market	piac	
+bank	bank	
+hospital	kórház	
+left	balra	
+right	jobbra	
+straight_ahead	egyenesen	
+here	itt	
+there	ott	
+near	közel	
+far	messze	
+train	vonat	
+bus	busz	
+car	autó	
+ticket	jegy	
+station	állomás	railway station: pályaudvar
+airport	repülőtér	
+plane	repülőgép	
+boat	hajó	
+bicycle	bicikli	formal: kerékpár
+road	út	
+map	térkép	
+passport	útlevél	
+hotel	szálloda	also: hotel
+luggage	poggyász	informal: csomag
+journey	utazás	
+sun	nap	same word as "day"
+rain	eső	
+snow	hó	
+wind	szél	
+sky	ég	
+cloud	felhő	
+sea	tenger	
+river	folyó	
+mountain	hegy	
+tree	fa	also "wood"
+flower	virág	
+forest	erdő	
+lake	tó	
+island	sziget	
+weather	időjárás	also: idő
+shirt	ing	
+shoe	cipő	
+coat	kabát	
+hat	kalap	
+dress	ruha	also "clothes"
+trousers	nadrág	
+money	pénz	
+price	ár	
+cheap	olcsó	
+expensive	drága	also "dear"
+how_much	mennyibe kerül?	
+receipt	blokk	formal: nyugta
+size	méret	
+gift	ajándék	
+bag	táska	plastic bag: zacskó
+work	munka	
+office	iroda	
+teacher	tanár	f. tanárnő
+student	diák	university: egyetemista, hallgató
+university	egyetem	
+lesson	lecke	class: óra
+question	kérdés	
+answer	válasz	
+word	szó	
+language	nyelv	also "tongue"
+computer	számítógép	
+phone	telefon	
+pen	toll	also "feather"
+paper	papír	
+exam	vizsga	
+happy	boldog	
+sad	szomorú	
+tired	fáradt	
+i_am_hungry	éhes vagyok	
+i_am_thirsty	szomjas vagyok	
+angry	dühös	
+fear	félelem	
+love	szerelem	affection/family love: szeretet
+i_love_you	szeretlek	one word: -lek = "I … you"
+i_miss_you	hiányzol	literally "you are missing"
+proud	büszke	
+calm	nyugodt	
+kiss	csók	informal: puszi
+smile	mosoly	
+dream	álom	
+day	nap	
+week	hét	
+month	hónap	
+year	év	
+today	ma	
+tomorrow	holnap	
+yesterday	tegnap	
+now	most	
+morning	reggel	
+evening	este	
+monday	hétfő	not capitalised
+saturday	szombat	
+sunday	vasárnap	
+hour	óra	also "clock" and "class"
+always	mindig	
+what	mi?	
+who	ki?	
+where	hol?	where to: hova? where from: honnan?
+when	mikor?	
+why	miért?	
+how	hogyan?	also: hogy?
+which	melyik?	
+and	és	
+but	de	
+or	vagy	
+because	mert	
+with	-val / -vel	suffix: kávéval (with coffee)
+without	nélkül	postposition: tej nélkül
+very	nagyon	
+also	is	follows the word it refers to
+dog	kutya	
+cat	macska	informal: cica
+horse	ló	
+cow	tehén	
+bird	madár	
+pig	disznó	also: sertés
+sheep	birka	also: juh
+hen	tyúk	
+mouse	egér	
+fox	róka	
+farm	tanya	also: farm
+field	mező	ploughed field: szántóföld
+village	falu	
+bridge	híd	
+castle	vár	
+song	dal	also: ének
+music	zene	
+dance	tánc	
+story	történet	tale: mese
+festival	ünnep	also: fesztivál
+tradition	hagyomány	
+history	történelem	
+ancestor	ős	pl. ősök
+homeland	haza	
+poem	vers	
+game	játék	
+holiday	szabadság	school holidays: szünet; public holiday: ünnepnap
+christmas	karácsony	
+birthday	születésnap	
+cheers	egészségedre!	formal/plural: egészségére! / egészségetekre!

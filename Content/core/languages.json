@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "languages": [
+    {"id": "nl", "name": "Dutch", "nativeName": "Nederlands", "family": "West Germanic", "speechLocale": "nl-NL", "altSpeechLocales": ["nl-BE"], "whisperCode": "nl", "chatterboxCode": "nl", "translationCode": "nl", "reviewStatus": "author-drafted; native review pending", "flag": "🇳🇱🇧🇪"},
+    {"id": "fr", "name": "French", "nativeName": "Français", "family": "Romance", "speechLocale": "fr-FR", "altSpeechLocales": ["fr-BE", "fr-CH", "fr-CA"], "whisperCode": "fr", "chatterboxCode": "fr", "translationCode": "fr", "reviewStatus": "author-drafted; native review pending", "flag": "🇫🇷🇧🇪🇨🇭🇨🇦"},
+    {"id": "de", "name": "German", "nativeName": "Deutsch", "family": "West Germanic", "speechLocale": "de-DE", "altSpeechLocales": ["de-AT", "de-CH"], "whisperCode": "de", "chatterboxCode": "de", "translationCode": "de", "reviewStatus": "author-drafted; native review pending", "flag": "🇩🇪🇦🇹🇨🇭"},
+    {"id": "it", "name": "Italian", "nativeName": "Italiano", "family": "Romance", "speechLocale": "it-IT", "altSpeechLocales": ["it-CH"], "whisperCode": "it", "chatterboxCode": "it", "translationCode": "it", "reviewStatus": "author-drafted; native review pending", "flag": "🇮🇹"},
+    {"id": "da", "name": "Danish", "nativeName": "Dansk", "family": "North Germanic", "speechLocale": "da-DK", "altSpeechLocales": [], "whisperCode": "da", "chatterboxCode": "da", "translationCode": "da", "reviewStatus": "author-drafted; native review pending", "flag": "🇩🇰"},
+    {"id": "ga", "name": "Irish", "nativeName": "Gaeilge", "family": "Celtic (Goidelic)", "speechLocale": "ga-IE", "altSpeechLocales": [], "whisperCode": null, "chatterboxCode": null, "translationCode": "ga", "reviewStatus": "author-drafted; native review strongly recommended (low-resource)", "flag": "🇮🇪"},
+    {"id": "cy", "name": "Welsh", "nativeName": "Cymraeg", "family": "Celtic (Brythonic)", "speechLocale": "cy-GB", "altSpeechLocales": [], "whisperCode": "cy", "chatterboxCode": null, "translationCode": "cy", "reviewStatus": "author-drafted; native review strongly recommended (low-resource)", "flag": "🏴󠁧󠁢󠁷󠁬󠁳󠁿"},
+    {"id": "gd", "name": "Scottish Gaelic", "nativeName": "Gàidhlig", "family": "Celtic (Goidelic)", "speechLocale": "gd-GB", "altSpeechLocales": [], "whisperCode": null, "chatterboxCode": null, "translationCode": "gd", "reviewStatus": "author-drafted; native review strongly recommended (low-resource)", "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿"},
+    {"id": "sco", "name": "Scots", "nativeName": "Scots", "family": "West Germanic (Anglic)", "speechLocale": "sco", "altSpeechLocales": [], "whisperCode": null, "chatterboxCode": null, "translationCode": "sco", "reviewStatus": "author-drafted; spelling not standardised; native review strongly recommended", "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿"},
+    {"id": "rm", "name": "Romansh", "nativeName": "Rumantsch", "family": "Romance (Rhaeto-Romance)", "speechLocale": "rm-CH", "altSpeechLocales": [], "whisperCode": null, "chatterboxCode": null, "translationCode": "rm", "reviewStatus": "author-drafted in Rumantsch Grischun; native review strongly recommended (low-resource)", "flag": "🇨🇭"},
+    {"id": "hu", "name": "Hungarian", "nativeName": "Magyar", "family": "Uralic (Finno-Ugric)", "speechLocale": "hu-HU", "altSpeechLocales": [], "whisperCode": "hu", "chatterboxCode": null, "translationCode": "hu", "reviewStatus": "author-drafted; native review pending", "flag": "🇭🇺"},
+    {"id": "sk", "name": "Slovak", "nativeName": "Slovenčina", "family": "West Slavic", "speechLocale": "sk-SK", "altSpeechLocales": [], "whisperCode": "sk", "chatterboxCode": null, "translationCode": "sk", "reviewStatus": "author-drafted; native review pending", "flag": "🇸🇰"},
+    {"id": "en", "name": "English — Regional Accent Mastery", "nativeName": "English", "family": "West Germanic (Anglic)", "speechLocale": "en-GB", "altSpeechLocales": ["en-IE", "en-US"], "whisperCode": "en", "chatterboxCode": "en", "translationCode": "en", "reviewStatus": "author-drafted; IPA reference SSBE", "flag": "🇬🇧"}
+  ],
+  "futureLanguages": [
+    {"id": "cs", "name": "Czech", "nativeName": "Čeština"},
+    {"id": "hr", "name": "Croatian", "nativeName": "Hrvatski"},
+    {"id": "sl", "name": "Slovenian", "nativeName": "Slovenščina"},
+    {"id": "fy", "name": "West Frisian", "nativeName": "Frysk"}
+  ]
+}

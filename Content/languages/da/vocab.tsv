@@ -1,0 +1,301 @@
+id	term	note
+hello	hej	formal: goddag
+goodbye	farvel	informal: hej hej, vi ses
+good_morning	godmorgen	
+good_evening	godaften	
+good_night	godnat	
+please	vær så venlig	Danish often uses tone or "gerne" instead; tak also used
+thank_you	tak	mange tak = thank you very much
+yes	ja	contradicting a negative: jo
+no	nej	
+sorry	undskyld	
+excuse_me	undskyld	
+welcome	velkommen	
+how_are_you	hvordan går det?	
+fine	det går godt	
+my_name_is	jeg hedder …	
+i	jeg	
+you	du	formal (rare): De
+he	han	
+she	hun	
+we	vi	
+they	de	
+man	en mand	pl. mænd
+woman	en kvinde	
+child	et barn	pl. børn
+boy	en dreng	
+girl	en pige	
+friend	en ven	f. en veninde
+person	en person	also: et menneske
+name	et navn	
+neighbour	en nabo	
+family	en familie	
+mother	en mor	
+father	en far	
+brother	en bror	
+sister	en søster	
+son	en søn	
+daughter	en datter	
+grandmother	en mormor	mother's mother; father's mother: farmor
+grandfather	en morfar	mother's father; father's father: farfar
+uncle	en onkel	also: morbror / farbror
+aunt	en tante	also: moster / faster
+cousin	en fætter	f. en kusine
+husband	en mand	also: ægtemand
+wife	en kone	also: hustru
+parents	forældre	
+one	en	neuter: et
+two	to	
+three	tre	
+four	fire	
+five	fem	
+six	seks	
+seven	syv	
+eight	otte	
+nine	ni	
+ten	ti	
+eleven	elleve	
+twelve	tolv	
+twenty	tyve	
+hundred	hundrede	
+thousand	tusind	
+bread	et brød	rye bread: rugbrød
+water	vand	
+coffee	kaffe	
+tea	te	
+milk	mælk	
+cheese	ost	
+meat	kød	
+fish	en fisk	
+apple	et æble	
+beer	en øl	
+wine	vin	
+soup	en suppe	
+egg	et æg	
+butter	smør	
+potato	en kartoffel	
+house	et hus	
+room	et værelse	
+kitchen	et køkken	
+door	en dør	
+window	et vindue	
+table	et bord	
+chair	en stol	
+bed	en seng	
+key	en nøgle	
+garden	en have	
+bathroom	et badeværelse	
+roof	et tag	
+wall	en væg	outside wall: en mur
+lamp	en lampe	
+book	en bog	pl. bøger
+head	et hoved	
+eye	et øje	pl. øjne
+ear	et øre	
+nose	en næse	
+mouth	en mund	
+hand	en hånd	
+foot	en fod	pl. fødder
+heart	et hjerte	
+tooth	en tand	pl. tænder
+arm	en arm	
+leg	et ben	
+doctor	en læge	
+ill	syg	
+pain	smerte	ondt = hurt (jeg har ondt)
+medicine	medicin	
+red	rød	
+blue	blå	
+green	grøn	
+yellow	gul	
+white	hvid	
+black	sort	
+big	stor	
+small	lille	plural: små
+good	god	
+bad	dårlig	
+new	ny	
+old	gammel	
+beautiful	smuk	also: flot, pæn
+hot	varm	very hot: hed
+cold	kold	
+to_be	at være	er (all persons)
+to_have	at have	har
+to_go	at gå	by vehicle: at køre
+to_come	at komme	
+to_eat	at spise	
+to_drink	at drikke	
+to_speak	at tale	also: at snakke
+to_see	at se	
+to_hear	at høre	
+to_know	at vide	people: at kende
+to_want	at ville	to want something: at gerne ville have
+to_live	at bo	to be alive: at leve
+to_sleep	at sove	
+to_do	at gøre	to make: at lave
+to_say	at sige	
+to_read	at læse	
+to_write	at skrive	
+to_learn	at lære	
+to_understand	at forstå	
+to_work	at arbejde	
+to_buy	at købe	
+to_give	at give	
+to_take	at tage	
+to_love	at elske	
+to_sing	at synge	
+to_play	at spille	children playing: at lege
+to_open	at åbne	
+to_close	at lukke	
+to_help	at hjælpe	
+to_wait	at vente	
+town	en by	
+street	en gade	
+church	en kirke	
+school	en skole	
+shop	en butik	
+market	et marked	
+bank	en bank	
+hospital	et hospital	also: et sygehus
+left	til venstre	
+right	til højre	
+straight_ahead	ligeud	
+here	her	
+there	der	
+near	tæt på	
+far	langt væk	
+train	et tog	
+bus	en bus	
+car	en bil	
+ticket	en billet	
+station	en station	train station: banegård
+airport	en lufthavn	
+plane	et fly	
+boat	en båd	
+bicycle	en cykel	
+road	en vej	
+map	et kort	
+passport	et pas	
+hotel	et hotel	
+luggage	bagage	
+journey	en rejse	
+sun	en sol	
+rain	regn	
+snow	sne	
+wind	vind	
+sky	en himmel	
+cloud	en sky	
+sea	et hav	
+river	en flod	small: en å
+mountain	et bjerg	
+tree	et træ	
+flower	en blomst	
+forest	en skov	
+lake	en sø	
+island	en ø	
+weather	vejr	
+shirt	en skjorte	
+shoe	en sko	
+coat	en frakke	
+hat	en hat	
+dress	en kjole	
+trousers	bukser	
+money	penge	
+price	en pris	
+cheap	billig	
+expensive	dyr	
+how_much	hvad koster det?	
+receipt	en kvittering	
+size	en størrelse	
+gift	en gave	
+bag	en taske	plastic bag: en pose
+work	arbejde	
+office	et kontor	
+teacher	en lærer	
+student	en studerende	
+university	et universitet	
+lesson	en lektion	
+question	et spørgsmål	
+answer	et svar	
+word	et ord	
+language	et sprog	
+computer	en computer	
+phone	en telefon	mobile: en mobil
+pen	en kuglepen	
+paper	papir	
+exam	en eksamen	
+happy	glad	also: lykkelig (deeply happy)
+sad	ked af det	also: trist
+tired	træt	
+i_am_hungry	jeg er sulten	
+i_am_thirsty	jeg er tørstig	
+angry	vred	
+fear	frygt	also: angst
+love	kærlighed	
+i_love_you	jeg elsker dig	
+i_miss_you	jeg savner dig	
+proud	stolt	
+calm	rolig	
+kiss	et kys	
+smile	et smil	
+dream	en drøm	
+day	en dag	
+week	en uge	
+month	en måned	
+year	et år	
+today	i dag	
+tomorrow	i morgen	
+yesterday	i går	
+now	nu	
+morning	en morgen	
+evening	en aften	
+monday	mandag	
+saturday	lørdag	
+sunday	søndag	
+hour	en time	o'clock: klokken
+always	altid	
+what	hvad?	
+who	hvem?	
+where	hvor?	
+when	hvornår?	
+why	hvorfor?	
+how	hvordan?	
+which	hvilken?	neuter: hvilket; plural: hvilke
+and	og	pronounced like "o"
+but	men	
+or	eller	
+because	fordi	
+with	med	
+without	uden	
+very	meget	
+also	også	
+dog	en hund	
+cat	en kat	
+horse	en hest	
+cow	en ko	pl. køer
+bird	en fugl	
+pig	en gris	
+sheep	et får	
+hen	en høne	
+mouse	en mus	
+fox	en ræv	
+farm	en gård	also: en bondegård
+field	en mark	
+village	en landsby	
+bridge	en bro	
+castle	et slot	
+song	en sang	
+music	musik	
+dance	en dans	
+story	en historie	
+festival	en fest	music festival: en festival
+tradition	en tradition	
+history	historie	same word as "story"
+ancestor	en forfader	pl. forfædre
+homeland	et fædreland	
+poem	et digt	
+game	et spil	
+holiday	en ferie	
+christmas	jul	
+birthday	en fødselsdag	
+cheers	skål!	
