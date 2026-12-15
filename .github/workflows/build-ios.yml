@@ -152,7 +152,7 @@ jobs:
           {
             echo "## ZMF Polyglot build"
             echo ""
-            echo "- Xcode: $(xcodebuild -version | head -1)"
+            echo "- Xcode: $(xcodebuild -version 2>/dev/null | sed -n 1p)"
             echo "- Signed IPA: ${{ steps.signing.outputs.signed }}"
             ls -la build/dist 2>/dev/null | sed 's/^/    /' || echo "- No IPA produced"
             [ -f build/dist/SHA256SUMS.txt ] && { echo '```'; cat build/dist/SHA256SUMS.txt; echo '```'; }
